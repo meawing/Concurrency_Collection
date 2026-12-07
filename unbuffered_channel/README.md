@@ -1,1 +1,0 @@
-Golang-type unbuffered channel
