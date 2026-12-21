@@ -35,6 +35,14 @@ void ThreadPool::Wait() {
     task_queue_.Close();
 }
 
+void ThreadPool::Hold() {
+    wait_group_.Add(1);
+}
+
+void ThreadPool::Release() {
+    wait_group_.Done();
+}
+
 ThreadPool* ThreadPool::This() {
     // Return the thread-local pointer to the thread pool, or nullptr if not set.
     return current_pool;

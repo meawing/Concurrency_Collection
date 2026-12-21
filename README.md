@@ -1,1 +1,1 @@
-My collection of random pieces of synchronization algorithms.
+My collection of random pieces of synchronization algorithms in random languages.

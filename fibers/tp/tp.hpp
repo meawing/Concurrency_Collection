@@ -17,6 +17,11 @@ public:
     void Submit(Task task);
     void Wait();
 
+    // Unfinished work that sits in no queue, such as a parked fiber. Wait() does not
+    // return between Hold() and the matching Release().
+    void Hold();
+    void Release();
+
     static ThreadPool* This();
 
 private:
